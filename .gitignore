@@ -12,3 +12,7 @@
 tmp/
 *_preview*.png
 *_layout_check-*.png
+
+# Local reference books and incomplete downloads
+reference/
+*.crdownload
